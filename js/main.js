@@ -8,6 +8,7 @@ import { initAboutTerminal } from './about-terminal.js';
 import { initForm } from './form.js';
 import { initSlashDividers } from './divider.js';
 import { initCasesMedia } from './cases-media.js';
+import { initTracking } from './track.js';
 
 function initFooterYear() {
   const yearEl = document.getElementById('footer-year');
@@ -24,5 +25,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initForm();
   initSlashDividers();
   initCasesMedia();
+  initTracking();
   initFooterYear();
 });

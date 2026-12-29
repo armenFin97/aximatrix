@@ -4,6 +4,13 @@
   "compatibility_date": "2024-09-23",
   "workers_dev": true,
   "vars": {
-    "TO_EMAIL": "armenfin97@gmail.com"
-  }
+    "TO_EMAIL": "armenfin97@gmail.com",
+    "SITE_URL": "https://aximatrix.com"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "TRACKING",
+      "id": "b8bcf62676f5471fad9254e475726cd7"
+    }
+  ]
 }

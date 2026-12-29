@@ -1,0 +1,41 @@
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Secrets and local credentials — never commit
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+**/*oauth*.json
+**/*credentials*.json
+**/*token*.json
+**/cookies.txt
+**/login.json
+*.pem
+*.key
+*.p12
+
+# Local admin database and runtime data
+admin/data/
+admin/node_modules/
+
+# Outreach mail credentials and personal recipient data
+outreach/.env
+outreach/send-log.json
+outreach/recipients.json
+
+# Cloudflare local secrets
+workers/.dev.vars
+workers/.wrangler/
+
+# CRM export — contains personal data, never publish
+prospects=data.json
+*.sqlite
+*.db
+
+# OS / IDE
+.idea/
+.vscode/

@@ -175,6 +175,7 @@ export function initForm() {
 
       resetFormState(form, inputs);
       showFormStatus(form, MESSAGES.sendSuccess, true);
+      form.dispatchEvent(new CustomEvent("aximatrix:form-success", { bubbles: true }));
     } catch {
       showFormStatus(form, MESSAGES.sendError, false);
     } finally {
