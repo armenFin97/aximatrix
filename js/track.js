@@ -106,5 +106,10 @@ export function initTracking() {
 
   form.addEventListener("aximatrix:form-success", () => {
     track(leadId, "form_submit");
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: "generate_lead" });
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "generate_lead");
+    }
   });
 }

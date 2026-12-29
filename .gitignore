@@ -18,6 +18,11 @@ Thumbs.db
 *.key
 *.p12
 
+# Local admin, outreach CRM, and generator scripts — never publish
+admin/
+outreach/
+scripts/
+
 # Local admin database and runtime data
 admin/data/
 admin/node_modules/
