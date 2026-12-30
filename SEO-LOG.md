@@ -47,7 +47,7 @@
 
 ### Pull request
 
-- (filled after push)
+- https://github.com/armenFin97/aximatrix/pull/3 — favicon + OG image (`cursor/seo-favicon-og-2026-12-30`).
 
 ### Next
 
