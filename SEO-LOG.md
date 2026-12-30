@@ -2,6 +2,61 @@
 
 ---
 
+## 2026-12-30 (run 2) — Favicon & Open Graph share image
+
+**Trigger:** Scheduled automation (cron).
+
+### Main task
+
+- **SEO-003** + **SEO-004**: Replace empty `favicon.ico`; add branded `assets/images/og-share.png` (1200×630) and `og:image` / `twitter:image` on all 13 indexable HTML pages.
+
+### Problem
+
+- `favicon.ico` was 0 bytes (repo and live).
+- No social preview image; `twitter:card` was `summary` only.
+
+### Changes
+
+- Generated favicon (16/32px ICO) and OG PNG from brand colors (`#010204`, `#d6ff63`) and logo SVG.
+- Added `og:image`, dimensions, alt, and `twitter:image`; upgraded card to `summary_large_image`.
+
+### Verification
+
+- `file favicon.ico` → non-zero MS Windows icon resource.
+- `file assets/images/og-share.png` → 1200×630 PNG (~24 KB).
+- `og:image` present in all 13 `*/index.html` files (grep count 13).
+- Live crawl after deploy: pending merge (PR).
+
+### Weekly SEO snapshot (GSC / GA4)
+
+*Period aligned to GSC lag: current 2026-12-21–2026-12-27 vs previous 2026-12-14–2026-12-20.*
+
+| Source | Metric | Current | Previous |
+|--------|--------|---------|----------|
+| GSC | Clicks | 0 | 0 |
+| GSC | Impressions | 8 | 0 |
+| GA4 | Organic sessions | 0 | 0 |
+| GA4 | Engaged organic sessions | 0 | 0 |
+
+- GSC sitemap API: 13 URLs submitted, indexed count `0` in sitemap summary (early property; URL Inspection on 2026-12-30 still showed `/services/` indexed).
+- Sample too small for trend conclusions; continue monitoring.
+
+### Other
+
+- **SEO-002** → **Done**: Search Analytics API succeeds with `sc-domain:aximatrix.com`.
+
+### Pull request
+
+- (filled after push)
+
+### Next
+
+1. **SEO-005** — Footer/services hub links to vertical + Caspio pages.
+2. **SEO-007** — GA4 organic channel and lead events with owner.
+3. Post-deploy: confirm `https://aximatrix.com/favicon.ico` and OG tags via LinkedIn/Facebook debugger.
+
+---
+
 ## 2026-12-30 — Initial audit & SEO operating system
 
 **Trigger:** Scheduled automation (cron 05:00 UTC).
