@@ -30,7 +30,7 @@
 
 ### Pull request
 
-- *(filled after `open_git_pr`)*
+- https://github.com/armenFin97/aximatrix/pull/2
 
 ### Next
 
