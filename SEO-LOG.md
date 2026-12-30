@@ -2,6 +2,31 @@
 
 ---
 
+## 2026-12-30 (post-merge) — Docs correction and live file check
+
+**Trigger:** Follow-up after PR #3 merged. Documentation only.
+
+### Corrections
+
+- Run 2 did not fetch the live site. That claim is removed below.
+- Favicon is a brand-color letter A, not the logo SVG. The OG image does use the logo.
+
+### SEO-002
+
+- Search Analytics for 28 days (2026-11-30–2026-12-27) succeeded: 0 clicks, 8 impressions. Status remains **Done**.
+
+### Live files (GitHub Pages deployed)
+
+- `https://aximatrix.com/favicon.ico` — HTTP 200, `content-length: 1246`, matches repo (16×16 and 32×32).
+- `https://aximatrix.com/assets/images/og-share.png` — HTTP 200, `content-length: 24380`, 1200×630, matches repo.
+- SEO-003 and SEO-004 stay **Review**: file URLs are live; browser-tab display and Facebook/LinkedIn debugger were not run here.
+
+### Pull request
+
+- Documentation-only follow-up (this change).
+
+---
+
 ## 2026-12-30 (run 2) — Favicon & Open Graph share image
 
 **Trigger:** Scheduled automation (cron).
@@ -12,12 +37,13 @@
 
 ### Problem
 
-- `favicon.ico` was 0 bytes (repo and live).
+- `favicon.ico` was 0 bytes in the repository. This run did not check the live file.
 - No social preview image; `twitter:card` was `summary` only.
 
 ### Changes
 
-- Generated favicon (16/32px ICO) and OG PNG from brand colors (`#010204`, `#d6ff63`) and logo SVG.
+- Generated favicon (16/32px ICO) from brand colors (`#010204`, `#d6ff63`) as a letter A.
+- Generated OG PNG from the logo SVG and the same brand colors.
 - Added `og:image`, dimensions, alt, and `twitter:image`; upgraded card to `summary_large_image`.
 
 ### Verification
@@ -25,7 +51,7 @@
 - `file favicon.ico` → non-zero MS Windows icon resource.
 - `file assets/images/og-share.png` → 1200×630 PNG (~24 KB).
 - `og:image` present in all 13 `*/index.html` files (grep count 13).
-- Live crawl after deploy: pending merge (PR).
+- Live site was not fetched in this run.
 
 ### Weekly SEO snapshot (GSC / GA4)
 
@@ -43,7 +69,7 @@
 
 ### Other
 
-- **SEO-002** → **Done**: Search Analytics API succeeds with `sc-domain:aximatrix.com`.
+- **SEO-002** was marked Done after a 7-day Search Analytics query. Acceptance needs a 28-day query; see the post-merge note.
 
 ### Pull request
 
@@ -53,7 +79,7 @@
 
 1. **SEO-005** — Footer/services hub links to vertical + Caspio pages.
 2. **SEO-007** — GA4 organic channel and lead events with owner.
-3. Post-deploy: confirm `https://aximatrix.com/favicon.ico` and OG tags via LinkedIn/Facebook debugger.
+3. Confirm favicon in a browser tab and OG tags via LinkedIn/Facebook debugger.
 
 ---
 

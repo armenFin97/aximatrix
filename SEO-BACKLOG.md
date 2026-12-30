@@ -28,7 +28,7 @@ Statuses: `Backlog` | `To Do` | `In Progress` | `Review` | `Done`
 | **Goal** | Daily jobs read GSC without permission errors. |
 | **Expected result** | Env `GSC_SITE_URL=sc-domain:aximatrix.com` in automation secrets. |
 | **Acceptance** | Search Analytics query succeeds for last 28 days (may return empty rows). |
-| **Links** | Verified Search Analytics API 2026-12-30 (`sc-domain:aximatrix.com`, 8 impressions in window 2026-12-21–27). |
+| **Links** | Search Analytics query for 2026-11-30–2026-12-27 succeeded on 2026-12-30 (0 clicks, 8 impressions). |
 
 ---
 
