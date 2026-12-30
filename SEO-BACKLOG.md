@@ -9,7 +9,7 @@ Statuses: `Backlog` | `To Do` | `In Progress` | `Review` | `Done`
 | Field | Value |
 |-------|--------|
 | **Priority** | P1 |
-| **Status** | Review |
+| **Status** | Done |
 | **Problem** | No persistent SEO strategy or task tracking in the repo. |
 | **Goal** | Document baseline audit, priorities, and 30-day plan. |
 | **Expected result** | `SEO-ROADMAP.md`, `SEO-BACKLOG.md`, `SEO-LOG.md` maintained. |

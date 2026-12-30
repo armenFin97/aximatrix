@@ -38,7 +38,7 @@
 
 ### 5. Pull requests
 
-- Pending: PR for SEO documentation files on branch `cursor/seo-daily-2026-12-30`.
+- https://github.com/armenFin97/aximatrix/pull/1 — SEO documentation (`cursor/seo-daily-2026-12-30`).
 
 ### 6. New opportunities
 
