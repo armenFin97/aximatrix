@@ -23,7 +23,7 @@
 
 ### Pull request
 
-- Documentation-only follow-up (this change).
+- https://github.com/armenFin97/aximatrix/pull/4 — documentation correction (`cursor/seo-docs-post-merge-0c32`).
 
 ---
 
