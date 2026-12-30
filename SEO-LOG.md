@@ -2,6 +2,42 @@
 
 ---
 
+## 2026-12-30 (run 2) — Favicon, Open Graph, weekly KPIs
+
+**Trigger:** Scheduled automation (cron).
+
+### Problem
+
+- Empty `favicon.ico` (P1).
+- No share preview image or `og:image` / `twitter:image` (P1).
+- P0 **SEO-002** needed confirmation after owner env update.
+
+### Changed
+
+- Generated `favicon.ico` (16/32/48) and `assets/images/og-share.png` (1200×630) from brand colors + logo SVG.
+- Added `og:image`, dimensions, alt, `twitter:image`, and `summary_large_image` on all 13 `index.html` pages.
+- Added `SEO-WEEKLY-REPORT.md`; marked **SEO-002** Done, **SEO-003/004** Review in backlog.
+
+### Verified
+
+- GSC Search Analytics API succeeds with `sc-domain:aximatrix.com` (2026-12-30).
+- Local: `favicon.ico` and `og-share.png` non-zero; HTML meta present on all pages.
+- Live previews for OG/favicon require deploy after merge.
+
+### Expected effect
+
+- Richer link previews in Slack/LinkedIn/iMessage after deploy; valid tab icon. No ranking change expected from meta assets alone.
+
+### Pull request
+
+- *(filled after `open_git_pr`)*
+
+### Next
+
+- **SEO-005** internal linking; **SEO-007** GA4 organic + conversion setup with owner.
+
+---
+
 ## 2026-12-30 — Initial audit & SEO operating system
 
 **Trigger:** Scheduled automation (cron 05:00 UTC).

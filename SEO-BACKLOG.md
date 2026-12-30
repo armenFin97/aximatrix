@@ -23,12 +23,12 @@ Statuses: `Backlog` | `To Do` | `In Progress` | `Review` | `Done`
 | Field | Value |
 |-------|--------|
 | **Priority** | P0 |
-| **Status** | Backlog |
+| **Status** | Done |
 | **Problem** | `GSC_SITE_URL=https://aximatrix.com/` returns 403 from Search Console API; property is domain-type. |
 | **Goal** | Daily jobs read GSC without permission errors. |
 | **Expected result** | Env `GSC_SITE_URL=sc-domain:aximatrix.com` in automation secrets. |
 | **Acceptance** | Search Analytics query succeeds for last 28 days (may return empty rows). |
-| **Links** | GSC API 403 on URL-prefix property; working site list includes `sc-domain:aximatrix.com`. |
+| **Links** | Verified 2026-12-30: Search Analytics API OK with `sc-domain:aximatrix.com`. |
 
 ---
 
@@ -37,7 +37,7 @@ Statuses: `Backlog` | `To Do` | `In Progress` | `Review` | `Done`
 | Field | Value |
 |-------|--------|
 | **Priority** | P1 |
-| **Status** | Backlog |
+| **Status** | Review |
 | **Problem** | `favicon.ico` is 0 bytes in repo; weak browser/tab branding and minor quality signal. |
 | **Goal** | Valid favicon served from `https://aximatrix.com/favicon.ico`. |
 | **Expected result** | ICO or PNG referenced by all pages; file size &gt; 0. |
@@ -51,7 +51,7 @@ Statuses: `Backlog` | `To Do` | `In Progress` | `Review` | `Done`
 | Field | Value |
 |-------|--------|
 | **Priority** | P1 |
-| **Status** | Backlog |
+| **Status** | Review |
 | **Problem** | No `og:image` / `twitter:image` on any page; poor link previews in Slack, LinkedIn, iMessage. |
 | **Goal** | Consistent share card with branded image (recommended 1200×630 PNG). |
 | **Expected result** | `og:image`, `og:image:width`, `og:image:height`, `twitter:image` on all indexable pages. |
