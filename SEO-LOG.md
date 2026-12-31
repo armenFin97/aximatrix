@@ -45,7 +45,7 @@
 
 ### Pull request
 
-- (opened this run) — footer + services hub internal links.
+- https://github.com/armenFin97/aximatrix/pull/5 — footer + services hub internal links (`cursor/seo-footer-internal-links-2026-12-31`).
 
 ### Next
 
