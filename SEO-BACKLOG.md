@@ -65,12 +65,12 @@ Statuses: `Backlog` | `To Do` | `In Progress` | `Review` | `Done`
 | Field | Value |
 |-------|--------|
 | **Priority** | P2 |
-| **Status** | Backlog |
+| **Status** | Done |
 | **Problem** | `/healthcare/`, `/logistics/`, `/construction/`, `/caspio-development/` are not in primary header nav; discovery relies on sitemap and scattered CTAs. |
 | **Goal** | Crawl paths and user paths to money pages from home, services, and footer. |
 | **Expected result** | Footer and/or services hub links to all four URLs; optional nav dropdown later. |
 | **Acceptance** | Each vertical URL has ≥3 internal followed links from unique templates. |
-| **Links** | `js/navigation.js`, `services/index.html`, footer blocks |
+| **Links** | Footer `// Solutions` on all 13 `index.html`; industry grid on `services/index.html` (2026-12-31). |
 
 ---
 
