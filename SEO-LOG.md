@@ -47,7 +47,7 @@
 
 ### Pull request
 
-- (pending) — services spreadsheet/BPA on-page (`cursor/seo-services-spreadsheet-bpa-2027-01-01`).
+- https://github.com/armenFin97/aximatrix/pull/6 — services spreadsheet/BPA on-page (`cursor/seo-services-spreadsheet-bpa-2027-01-01`).
 
 ### Next
 
