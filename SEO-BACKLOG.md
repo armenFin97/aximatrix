@@ -141,3 +141,31 @@ Statuses: `Backlog` | `To Do` | `In Progress` | `Review` | `Done`
 | **Expected result** | Approved outline + single article page (HTML) when ready. |
 | **Acceptance** | Unique copy, internal links, meta, schema; owner approves claims. |
 | **Links** | Keyword theme in roadmap |
+
+---
+
+## SEO-011 — Services hub: spreadsheet replacement & BPA on-page
+
+| Field | Value |
+|-------|--------|
+| **Priority** | P2 |
+| **Status** | Review |
+| **Problem** | `/services/` lacked dedicated copy for “replace spreadsheets with custom software” and business process automation intents (roadmap week 2). |
+| **Goal** | Strengthen commercial landing page for core keyword themes without a thin article. |
+| **Expected result** | New H2 section + three benefit cards; meta description and Service JSON-LD updated. |
+| **Acceptance** | Live page contains section heading and BPA/spreadsheet phrasing; meta/JSON-LD match; sitemap `lastmod` for `/services/`. |
+| **Links** | `services/index.html`; `sitemap.xml` (2027-01-01). |
+
+---
+
+## SEO-012 — Four sitemap URLs not indexed (GSC)
+
+| Field | Value |
+|-------|--------|
+| **Priority** | P1 |
+| **Status** | Backlog |
+| **Problem** | URL Inspection API (2027-01-01): `caspio-development`, `healthcare`, `logistics` — Discovered, not indexed; `/contact/` — unknown to Google. Nine other sitemap URLs are Submitted and indexed. |
+| **Goal** | All 13 sitemap URLs indexed. |
+| **Expected result** | Coverage moves to indexed; contact URL discovered via crawl/internal links. |
+| **Acceptance** | Re-inspection shows Submitted and indexed (or equivalent) for all four URLs. |
+| **Links** | GSC URL Inspection 2027-01-01; footer Solutions links (SEO-005) already live. |
