@@ -1,6 +1,41 @@
 # SEO Log Archive — Aximatrix
 
-Entries moved from `SEO-LOG.md` on 2026-12-31.
+Entries moved from `SEO-LOG.md` on 2026-12-31 and 2027-01-01.
+
+---
+
+## 2026-12-31 — Weekly check & internal linking (SEO-005)
+
+**Trigger:** Scheduled automation (cron 05:00 UTC).
+
+### Weekly SEO report
+
+*GSC lag: current 2026-12-22–2026-12-28 vs previous 2026-12-15–2026-12-21. Source: Search Console & GA4 Data API (read-only).*
+
+| Source | Metric | Current | Previous |
+|--------|--------|---------|----------|
+| GSC | Clicks | 0 | 0 |
+| GSC | Impressions | 10 | 0 |
+| GSC | CTR | 0% | — |
+| GSC | Avg position | 6.6 | 0 (no rows) |
+| GA4 | Organic sessions | 0 | 0 |
+| GA4 | Engaged organic sessions | 0 | 0 |
+| GA4 | Organic conversions | 0 | — |
+| GA4 | Organic landing pages | (none) | — |
+
+**Indexing (sitemap):** 13 URLs in `https://aximatrix.com/sitemap.xml`; GSC sitemap summary reports `indexed: 0` for the submitted batch (2026-12-31 API). All 13 sitemap URLs returned HTTP 200 on live fetch (2026-12-31). `robots.txt` and `sitemap.xml` → 200.
+
+**Trend:** Impressions rose from 0 to 10 week-over-week; clicks and organic sessions remain zero. Sample is too small for reliable ranking or CTR conclusions.
+
+**Technical weekly:** Canonical, title, meta, OG image, and JSON-LD were not re-audited page-by-page (unchanged since 2026-12-30). No broken sitemap URLs found.
+
+### Main task — SEO-005
+
+**Problem:** Vertical and Caspio URLs had almost no sitewide internal links (footer nav omitted them; `/services/` linked only to Caspio in CTA).
+
+**Changes:** Footer group `// Solutions` and industry grid on `/services/`.
+
+**Pull request:** https://github.com/armenFin97/aximatrix/pull/5
 
 ---
 

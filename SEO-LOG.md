@@ -2,82 +2,59 @@
 
 ---
 
-## 2026-12-31 — Weekly check & internal linking (SEO-005)
+## 2027-01-01 — Weekly check & services on-page (SEO-011)
 
 **Trigger:** Scheduled automation (cron 05:00 UTC).
 
 ### Weekly SEO report
 
-*GSC lag: current 2026-12-22–2026-12-28 vs previous 2026-12-15–2026-12-21. Source: Search Console & GA4 Data API (read-only).*
+*GSC lag: current 2026-12-23–2026-12-29 vs previous 2026-12-16–2026-12-22. Source: Search Console & GA4 Data API (read-only).*
 
 | Source | Metric | Current | Previous |
 |--------|--------|---------|----------|
 | GSC | Clicks | 0 | 0 |
-| GSC | Impressions | 10 | 0 |
+| GSC | Impressions | 11 | 0 |
 | GSC | CTR | 0% | — |
-| GSC | Avg position | 6.6 | 0 (no rows) |
+| GSC | Avg position | 6.9 | 0 (no rows) |
 | GA4 | Organic sessions | 0 | 0 |
 | GA4 | Engaged organic sessions | 0 | 0 |
-| GA4 | Organic conversions | 0 | — |
+| GA4 | Organic conversions | 0 | 0 |
 | GA4 | Organic landing pages | (none) | — |
 
-**Indexing (sitemap):** 13 URLs in `https://aximatrix.com/sitemap.xml`; GSC sitemap summary reports `indexed: 0` for the submitted batch (2026-12-31 API). All 13 sitemap URLs returned HTTP 200 on live fetch (2026-12-31). `robots.txt` and `sitemap.xml` → 200.
+**Indexing (sitemap):** 13 URLs in `https://aximatrix.com/sitemap.xml`. Live fetch 2027-01-01: all 13 URLs, `robots.txt`, and `sitemap.xml` → HTTP 200; canonicals match loc on each page. GSC sitemap summary: 13 submitted, `indexed: 0` in batch summary (API 2027-01-01). URL Inspection (`sc-domain:aximatrix.com`): **9** Submitted and indexed, **4** not — `caspio-development`, `healthcare`, `logistics` (Discovered – currently not indexed); `/contact/` (URL unknown to Google). Logged as **SEO-012**.
 
-**Trend:** Impressions rose from 0 to 10 week-over-week; clicks and organic sessions remain zero. Sample is too small for reliable ranking or CTR conclusions.
+**Trend:** Impressions increased week-over-week (0 → 11). Clicks and GA4 organic remain zero. Sample too small for reliable CTR or ranking conclusions.
 
-**Technical weekly:** Canonical, title, meta, OG image, and JSON-LD were not re-audited page-by-page (unchanged since 2026-12-30). No broken sitemap URLs found.
+**Technical weekly:** Title, canonical, and meta verified on all sitemap URLs via live curl (2027-01-01). No broken sitemap URLs.
 
-### Main task — SEO-005
+### Main task — SEO-011
 
-**Problem:** Vertical and Caspio URLs had almost no sitewide internal links (footer nav omitted them; `/services/` linked only to Caspio in CTA).
+**Problem:** `/services/` did not target spreadsheet-replacement or business process automation intents in body copy or meta, despite roadmap week-2 priority.
 
 **Changes:**
 
-- Added footer group `// Solutions` with links to Healthcare, Logistics, Construction, and Caspio development on all 13 indexable pages.
-- Added an “Industry solutions” card grid on `/services/` with links to the same four URLs.
+- Added section “Replace spreadsheets with one operational platform” with intro copy and three cards (source of truth, BPA, integrations).
+- Updated meta description, Open Graph, and Twitter descriptions on `/services/`.
+- Expanded Service JSON-LD with description and provider Organization.
+- `sitemap.xml` `lastmod` for `/services/` → 2027-01-01.
 
 **Verification:**
 
-- `grep href="/healthcare/" **/*.html` → 15 matches across footer, services hub, and case CTA templates (same pattern for logistics, construction, Caspio).
-- Meets acceptance: ≥3 followed links from distinct templates (global footer, services hub, case vertical CTAs where applicable).
+- `grep` on `services/index.html` confirms section heading, “business process automation”, and “Replace spreadsheets” in meta/JSON-LD.
+- Local HTML structure unchanged (header/footer); H1 remains single in hero.
 
-**Expected effect:** Stronger crawl paths to commercial vertical pages; no ranking claim until GSC shows query/click growth.
+**Expected effect:** Clearer relevance for spreadsheet-replacement and BPA queries on the primary services URL; no ranking claim until GSC shows query/impression growth.
 
 ### Pull request
 
-- https://github.com/armenFin97/aximatrix/pull/5 — footer + services hub internal links (`cursor/seo-footer-internal-links-2026-12-31`).
+- https://github.com/armenFin97/aximatrix/pull/6 — services spreadsheet/BPA on-page (`cursor/seo-services-spreadsheet-bpa-2027-01-01`).
 
 ### Next
 
-1. **SEO-007** — GA4 organic channel and lead events (owner/GTM).
-2. **SEO-003 / SEO-004** — Optional manual OG debugger and browser favicon check; assets already live.
-3. Monitor GSC indexed count vs. 13 sitemap URLs as property matures.
+1. **SEO-012** — Monitor and improve indexing for Caspio, healthcare, logistics, and contact URLs.
+2. **SEO-007** — GA4 organic channel and lead events (owner/GTM).
+3. **SEO-009** — Monthly competitor SERP snapshot (due January; not run this launch — on-page task took priority).
 
 ---
 
-## 2026-12-30 (post-merge) — Docs correction and live file check
-
-**Trigger:** Follow-up after PR #3 merged. Documentation only.
-
-### Corrections
-
-- Run 2 did not fetch the live site. That claim is removed below.
-- Favicon is a brand-color letter A, not the logo SVG. The OG image does use the logo.
-
-### SEO-002
-
-- Search Analytics for 28 days (2026-11-30–2026-12-27) succeeded: 0 clicks, 8 impressions. Status remains **Done**.
-
-### Live files (GitHub Pages deployed)
-
-- `https://aximatrix.com/favicon.ico` — HTTP 200, `content-length: 1246`, matches repo (16×16 and 32×32).
-- `https://aximatrix.com/assets/images/og-share.png` — HTTP 200, `content-length: 24380`, 1200×630, matches repo.
-- SEO-003 and SEO-004 stay **Review**: file URLs are live; browser-tab display and Facebook/LinkedIn debugger were not run here.
-
-### Pull request
-
-- https://github.com/armenFin97/aximatrix/pull/4 — documentation correction (`cursor/seo-docs-post-merge-0c32`).
-
----
-
-*Older entries: `SEO-LOG-ARCHIVE.md` (2026-12-30 runs).*
+*Older entries: `SEO-LOG-ARCHIVE.md`.*
