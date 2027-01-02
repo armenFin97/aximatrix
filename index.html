@@ -33,16 +33,40 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Aximatrix",
-      "url": "https://aximatrix.com/",
-      "description": "Custom operational platforms for CRM, ERP workflows, portals, dashboards, and business automation.",
-      "areaServed": "Worldwide",
-      "serviceType": [
-        "Custom operational software",
-        "Custom CRM and ERP workflows",
-        "Caspio development",
-        "Business process automation"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://aximatrix.com/#website",
+          "name": "Aximatrix",
+          "url": "https://aximatrix.com/",
+          "publisher": { "@id": "https://aximatrix.com/#organization" }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://aximatrix.com/#organization",
+          "name": "Aximatrix",
+          "url": "https://aximatrix.com/",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "url": "https://aximatrix.com/contact/"
+          }
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://aximatrix.com/#professionalservice",
+          "name": "Aximatrix",
+          "url": "https://aximatrix.com/",
+          "description": "Custom operational platforms for CRM, ERP workflows, portals, dashboards, and business automation.",
+          "areaServed": "Worldwide",
+          "parentOrganization": { "@id": "https://aximatrix.com/#organization" },
+          "serviceType": [
+            "Custom operational software",
+            "Custom CRM and ERP workflows",
+            "Caspio development",
+            "Business process automation"
+          ]
+        }
       ]
     }
   </script>
@@ -252,6 +276,12 @@
           </li>
         </ul>
 
+        <p class="services__text">
+          <a href="/services/">Full services hub</a> &mdash; <a href="/healthcare/">Healthcare workflows</a>,
+          <a href="/logistics/">Logistics operations</a>, <a href="/construction/">Construction management</a>,
+          and <a href="/caspio-development/">Caspio development</a>.
+        </p>
+
         <div class="services__ref services__ref--secondary">
           <p class="services__ref-text">P-004&deg;</p>
         </div>
@@ -317,6 +347,14 @@
             </a>
           </li>
         </ul>
+
+        <p class="services__text">
+          Industry service pages:
+          <a href="/healthcare/">Healthcare workflow software</a> &middot;
+          <a href="/logistics/">Logistics management software</a> &middot;
+          <a href="/construction/">Construction operations software</a> &middot;
+          <a href="/caspio-development/">Caspio development partner</a>
+        </p>
 
         <div class="cases__ref cases__ref--primary">
           <p class="cases__ref-text">[Cases] P-005&deg;</p>
@@ -406,6 +444,9 @@
           <h2 class="contacts__title" id="contacts-title">Tell us what&rsquo;s<br>breaking.</h2>
           <p class="contacts__text">
             We&rsquo;ll tell you if we can fix it &mdash; and how fast. No pitch. No commitment. One conversation.
+          </p>
+          <p class="contacts__text">
+            <a href="/contact/">Dedicated contact page</a> &mdash; same form, shareable URL for your team.
           </p>
         </header>
 

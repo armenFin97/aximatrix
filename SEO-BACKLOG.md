@@ -149,12 +149,12 @@ Statuses: `Backlog` | `To Do` | `In Progress` | `Review` | `Done`
 | Field | Value |
 |-------|--------|
 | **Priority** | P2 |
-| **Status** | Review |
+| **Status** | Done |
 | **Problem** | `/services/` lacked dedicated copy for “replace spreadsheets with custom software” and business process automation intents (roadmap week 2). |
 | **Goal** | Strengthen commercial landing page for core keyword themes without a thin article. |
 | **Expected result** | New H2 section + three benefit cards; meta description and Service JSON-LD updated. |
 | **Acceptance** | Live page contains section heading and BPA/spreadsheet phrasing; meta/JSON-LD match; sitemap `lastmod` for `/services/`. |
-| **Links** | `services/index.html`; `sitemap.xml` (2027-01-01). |
+| **Links** | PR #6 merged 2027-01-01; live `https://aximatrix.com/services/` contains “Replace spreadsheets” (curl 2027-01-02). |
 
 ---
 
@@ -163,9 +163,24 @@ Statuses: `Backlog` | `To Do` | `In Progress` | `Review` | `Done`
 | Field | Value |
 |-------|--------|
 | **Priority** | P1 |
-| **Status** | Backlog |
+| **Status** | Review |
 | **Problem** | URL Inspection API (2027-01-01): `caspio-development`, `healthcare`, `logistics` — Discovered, not indexed; `/contact/` — unknown to Google. Nine other sitemap URLs are Submitted and indexed. |
 | **Goal** | All 13 sitemap URLs indexed. |
 | **Expected result** | Coverage moves to indexed; contact URL discovered via crawl/internal links. |
 | **Acceptance** | Re-inspection shows Submitted and indexed (or equivalent) for all four URLs. |
-| **Links** | GSC URL Inspection 2027-01-01; footer Solutions links (SEO-005) already live. |
+| **Links** | GSC URL Inspection 2027-01-01; homepage body links + WebSite/contactPoint schema (PR 2027-01-02); footer Solutions links (SEO-005). |
+| **Acceptance note** | Re-inspection pending after deploy; not Done until GSC shows indexed. |
+
+---
+
+## SEO-013 — Homepage crawl paths to contact URL
+
+| Field | Value |
+|-------|--------|
+| **Priority** | P2 |
+| **Status** | Review |
+| **Problem** | GSC listed `/contact/` as unknown while nav/footer linked it; homepage main content only exposed `#contacts` anchor. |
+| **Goal** | Explicit `/contact/` discovery from indexed homepage and structured data. |
+| **Expected result** | Body link to `/contact/`; ContactPoint URL in homepage JSON-LD; ContactPage `isPartOf` WebSite. |
+| **Acceptance** | grep confirms links and schema on `index.html` and `contact/index.html`; sitemap `lastmod` for `/contact/` updated. |
+| **Links** | Part of indexing PR 2027-01-02 with SEO-012. |
