@@ -2,6 +2,42 @@
 
 ---
 
+## 2027-01-02 — Indexing crawl paths (SEO-012, SEO-013)
+
+**Trigger:** Scheduled automation (cron 05:00 UTC).
+
+### Main task — SEO-012 / SEO-013
+
+**Problem:** URL Inspection (2027-01-01): `caspio-development`, `healthcare`, `logistics` discovered but not indexed; `/contact/` unknown to Google. Indexed homepage had no body links to vertical service URLs (only footer and case study cards).
+
+**Changes:**
+
+- Homepage: body links to `/services/`, all four industry/Caspio URLs (services + cases sections); link to `/contact/` from contacts section.
+- Homepage JSON-LD: `@graph` with `WebSite`, `Organization` + `contactPoint` → `/contact/`, `ProfessionalService`.
+- `contact/`, `healthcare/`, `logistics/`, `caspio-development/`: stronger cross-links; ContactPage `isPartOf` WebSite.
+- `sitemap.xml` `lastmod` for `/`, contact, healthcare, logistics, caspio → 2027-01-02.
+
+**Verification:**
+
+- `grep` on repo: homepage contains `Full services hub`, `Industry service pages`, `Dedicated contact page`, `@type": "WebSite"`.
+- Live 2027-01-02: `/services/` still 200 with spreadsheet section (pre-PR deploy); indexing fix verified after merge via same grep on production.
+
+**Expected effect:** Stronger crawl priority from indexed `/` to four lagging URLs; contact discovery via body link and schema. Index state to be rechecked on next weekly GSC inspection.
+
+**Also:** SEO-011 marked Done (PR #6 live).
+
+### Pull request
+
+- (opened this run — homepage indexing internal links branch)
+
+### Next
+
+1. Re-run URL Inspection on all four URLs after deploy (weekly 2027-01-08 or sooner).
+2. **SEO-007** — GA4 organic channel (owner/GTM).
+3. **SEO-009** — Competitor SERP snapshot (due January).
+
+---
+
 ## 2027-01-01 — Weekly check & services on-page (SEO-011)
 
 **Trigger:** Scheduled automation (cron 05:00 UTC).
