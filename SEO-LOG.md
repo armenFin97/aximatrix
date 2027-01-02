@@ -28,7 +28,7 @@
 
 ### Pull request
 
-- (opened this run — homepage indexing internal links branch)
+- https://github.com/armenFin97/aximatrix/pull/7 — homepage indexing internal links (`cursor/seo-indexing-internal-links-2027-01-02`).
 
 ### Next
 
